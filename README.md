@@ -1,4 +1,4 @@
-# The Studio Edit
+# Echolynk Company
 
 The Studio Edit is a small tech and game-focused business under Echolynk Companies. I build interactive websites, game plugins, mods, and tools for gaming communities. I also sketch original characters, gear, and fictional worlds, and write about what I learn along the way.
 
