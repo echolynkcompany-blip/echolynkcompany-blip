@@ -21,15 +21,15 @@
 ## 01. whoami
 
 ```typescript
-const The Studio Edit = {
+const Echolynk Company = {
   github: "@echolynkcompany-blip",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
+  role: "✏️ Software Developer",
+  aka: "Lilath",
+  currently: "✏️ building solutions",
   interests: [
-    "Consumer Technology",
+    "Software Development",
     "AI & Creative Technology",
-    "3D Wearable Fashion",
+    "Saas Products",
     "Onchain Products",
     "Neurotechnology"
   ],
